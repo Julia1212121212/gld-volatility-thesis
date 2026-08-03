@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating systems and IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated empirical outputs
+gold_thesis_corrected_outputs/
+outputs/*
+!outputs/README.md
+
+# Local data
+data/*
+!data/README.md
+
+# Logs
+*.log

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying thesis and repository release."
+title: "Volatility-Managed Gold Exposure: Thesis Replication Code"
+type: software
+authors:
+  - family-names: "Yang"
+    given-names: "Shuman"
+version: "1.0.0"
+date-released: "2026-08-03"
+repository-code: "https://github.com/YOUR-USERNAME/gld-volatility-thesis"
+abstract: >
+  Replication code for a rolling out-of-sample study of GLD volatility
+  forecasting, real-time variance calibration, and self-financing
+  volatility-managed portfolio implementation.
+keywords:
+  - gold volatility
+  - volatility targeting
+  - HAR
+  - dynamic model averaging
+  - forecast calibration
+  - portfolio implementation
+license: "All rights reserved"
